@@ -1,0 +1,4 @@
+# Python 3.14.4, CPU
+torch==2.15.0
+numpy==2.5.4
+scikit-learn==1.9.1
